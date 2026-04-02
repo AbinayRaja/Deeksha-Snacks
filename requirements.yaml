@@ -1,0 +1,17 @@
+packages:
+  "framer-motion": "For smooth hover effects, page transitions, and adding polish to the UI"
+  "react-hook-form": "For robust handling of the order form"
+  "@hookform/resolvers": "Zod integration for the order form"
+  "zod": "Schema validation for the order form"
+  "canvas-confetti": "For a celebratory effect when placing an order"
+  "@types/canvas-confetti": "Types for canvas-confetti"
+
+images:
+  - path: "artifacts/deeksha-snacks/public/images/hero-bg.png"
+    description: "Abstract festive background pattern with vibrant saffron orange, turmeric yellow, and spice red wavy shapes, bright, appetizing, warm Indian street food energy, seamless"
+    aspect_ratio: "16:9"
+
+notes:
+  - Frontend-only application using Context API for cart state
+  - No backend required, relying entirely on provided hardcoded data
+  - Using wouter for routing
